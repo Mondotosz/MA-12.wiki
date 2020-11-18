@@ -5,3 +5,6 @@
 * Boot drive name : Macos Catalina
 * GPU : Intel HD Graphics 5000 1.5 GB
 * Numéro de série : C07XK02PG1HV
+## Capacité requise pour macOS Mojave
+* RAM : 4 GB
+* Stockage : 12.5 GB
