@@ -5,12 +5,12 @@
 * Insérer le nom voulu pour la clé USB et Choisir le format
 ## Créer la clé bootable
 ### Big Sur
-* Telecharger l'OS sur [ici](https://apps.apple.com/us/app/macos-big-sur/id1526878132?ls=1&mt=12)
+* Telecharger Big Sur sur [l'appstore](https://apps.apple.com/us/app/macos-big-sur/id1526878132?ls=1&mt=12)
 ```bash
 sudo /Applications/Install\ macOS\ Big\ Sur.app/Contents/Resources/createinstallmedia --volume /Volumes/MyVolume
 ```
 ### Catalina
-* Telecharger l'OS sur [ici](https://apps.apple.com/us/app/macos-catalina/id1466841314?ls=1&mt=12)
+* Telecharger Catalina sur [l'appstore](https://apps.apple.com/us/app/macos-catalina/id1466841314?ls=1&mt=12)
 ```bash
 sudo /Applications/Install\ macOS\ Catalina.app/Contents/Resources/createinstallmedia --volume /Volumes/MyVolume
 ```
