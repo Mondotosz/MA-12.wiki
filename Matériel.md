@@ -18,3 +18,8 @@
 * GPU : Intel UHD Graphics 630 
 * Stockage : 500GB
 * Numéro de série : C07DHOVOPJJ9
+
+## Capacité requise pour macos Big sur
+* OS X 10.9 ou version plus récente
+* 4 Go de mémoire
+* 35,5 Go d’espace de stockage
