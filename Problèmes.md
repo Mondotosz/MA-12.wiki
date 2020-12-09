@@ -1,0 +1,2 @@
+# Utilisateurs(Big Sur)
+Nous avons rencontré un problème avec le contrôle parental. Le problème est que sur big sur si les utilisateurs ne font pas parti d'un groupe familial l'administrateur du mac ne peut pas gérer individuellement les utilisateurs sans se connecter sur les dit comptes.
