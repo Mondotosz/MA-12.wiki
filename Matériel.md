@@ -6,7 +6,7 @@
 * Stockage : 1 TB
 * Numéro de série : C07XK02PG1HV
 
-## Capacité requise pour MacOS Mojave
+## Capacité requise pour MacOS Catalina
 * RAM : 4 GB
 * Stockage : 12.5 GB
 
