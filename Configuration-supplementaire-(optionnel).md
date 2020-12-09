@@ -1,4 +1,3 @@
-# Configuration optionnel
 ## [Home brew](https://brew.sh/)
 Homebrew est un package manager
 ### En utilisant le script d'installation (Recommandé)
