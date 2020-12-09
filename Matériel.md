@@ -1,4 +1,4 @@
-## Mac mini
+## Mac mini 7.1
 * Processeur : 1.4 GHz Intel Core i5 2 coeurs
 * RAM : 4 GB 1600 MHz DDR3
 * Boot drive name : Macos Catalina
