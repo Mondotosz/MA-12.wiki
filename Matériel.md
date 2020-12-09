@@ -1,4 +1,3 @@
-# Matériel
 ## Mac mini
 * Processeur : 1.4 GHz Intel Core i5 2 coeurs
 * RAM : 4 GB 1600 MHz DDR3
