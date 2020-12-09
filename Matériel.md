@@ -13,9 +13,9 @@
 ## Mac mini 8.1
 * Processeur : 3 GHz Intel Core i5 6 coeurs
 * RAM : 16 GB 2667 MHz DDR4
-* Boot drive name : Macos Catalina
+* Boot drive name : Macos Big Sur
 * GPU : Intel UHD Graphics 630 
-* Stockage : 500GB
+* Stockage : 1To
 * Numéro de série : C07DHOVOPJJ9
 
 ## Capacité requise pour MacOS Big sur
