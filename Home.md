@@ -1,16 +1,3 @@
 Welcome to the MA-12 wiki!
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-asdad
+<br><br><br><br><br>
+asdasdas
