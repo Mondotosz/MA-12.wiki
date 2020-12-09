@@ -6,7 +6,7 @@
 * Stockage : 1 TB
 * Numéro de série : C07XK02PG1HV
 
-## Capacité requise pour macOS Mojave
+## Capacité requise pour MacOS Mojave
 * RAM : 4 GB
 * Stockage : 12.5 GB
 
@@ -18,7 +18,7 @@
 * Stockage : 500GB
 * Numéro de série : C07DHOVOPJJ9
 
-## Capacité requise pour macos Big sur
+## Capacité requise pour MacOS Big sur
 * OS X 10.9 ou version plus récente
 * 4 Go de mémoire
 * 35,5 Go d’espace de stockage
