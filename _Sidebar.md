@@ -3,3 +3,4 @@
   * [Réinitialisation](./Réinitialisation)
   * [Utilisateurs](./Utilisateurs)
   * [Configuration Supplémentaire](./Configuration-supplementaire-(optionnel))
+  * [Dual Boot](./Dual-Boot)
