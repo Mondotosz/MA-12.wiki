@@ -17,3 +17,12 @@
     * Terminal>Preferences (command+,)
         * Use bright colours for bold text
         * Autre personnalisation a choix
+## Commandes
+* `pwd`
+    pwd affiche le chemin de travail
+* `diff`
+    affiche la difference entre 2 fichiers
+* `chown`
+    permet de changer le proprietaire d'un dossier/fichier
+* `chmod`
+    permet de changer les permissions d'un fichier
