@@ -4,3 +4,4 @@
   * [Utilisateurs](./Utilisateurs)
   * [Configuration Supplémentaire](./Configuration-supplementaire-(optionnel))
   * [Dual Boot](./Dual-Boot)
+  * [Partage de ficher](./Partage-de-fichier)
