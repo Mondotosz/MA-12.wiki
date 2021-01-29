@@ -1,5 +1,5 @@
 ## Ajouter un utilisateur
-1. Accéder à l'onglet Utilisateurs et groupes dans les preferences système
+1. Accéder à l'onglet Utilisateurs et groupes dans les préférences système
 2. Activer l'élévation des privilèges en cliquant sur le cadenas
 3. Création de l'utilisateur avec le bouton '+'
 
