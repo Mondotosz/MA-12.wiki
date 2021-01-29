@@ -3,4 +3,4 @@
     * Sélectionner un dossier a partager et configurer les permissions
     * Options Avancées
         * Partager en utilisant SMB
-        * Sélectionner les utilisateurs pouvant accèder au partage via SMB
+        * Sélectionner les utilisateurs pouvant accéder au partage via SMB
