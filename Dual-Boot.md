@@ -1,8 +1,8 @@
 # Installation de Windows 10
-1. Télécharger windows 10 en format [iso](https://www.microsoft.com/en-us/software-download/windows10ISO)
-2. Ouvrir l'assistant bootcamp
+1. Télécharger Windows 10 en format [iso](https://www.microsoft.com/en-us/software-download/windows10ISO)
+2. Ouvrir l'assistant Bootcamp
 3. Sélectionner l'iso téléchargé
-4. Ajuster l'espace dédié à windows
+4. Ajuster l'espace dédié à Windows
 5. L'assistant s'occupe du reste, il suffit de configurer les comptes et on est bon
 
 # Installation de Linux
