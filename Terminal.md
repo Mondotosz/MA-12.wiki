@@ -61,8 +61,8 @@ Voici les principaux.
 - Éditeurs de texte
   - nano : simple d'utilisation
   - vim : complexe orienté poweruser
-- Moniteurs de resources
-  - top : basic, liste les processus et status des différentes resources système
+- Moniteurs de ressources
+  - top : basic, liste les processus et status des différentes ressources système
   - htop : plus userfriendly, ajoute des fonctionnalités, une représentation visuelle des ressources et utilise des couleurs
 - Utilitaires de disques
   - parted : permet de partitionner des disques
